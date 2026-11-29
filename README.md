@@ -1,4 +1,22 @@
-# IEM FED Cup — Auction Backend
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3c72,100:c31432&height=210&section=header&text=IEM%20FED%20Cup%20%C2%B7%20Auction%20Server&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Real-time%20bidding%20engine%3A%20bids%2C%20timers%2C%20budgets%2C%20squads&descAlignY=57&descSize=17" width="100%"/>
+
+<a href="https://github.com/Deepan003/iem-fedcup-backend">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1100&color=FF6B6B&center=true&vCenter=true&width=680&lines=Single+source+of+truth+for+every+bid;Live+updates+over+WebSockets;Node.js+%E2%80%A2+Express+%E2%80%A2+Socket.IO+%E2%80%A2+MongoDB" alt="Typing tagline"/>
+</a>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Node.js_20-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/Cloudflare_R2-F38020?style=for-the-badge&logo=cloudflare&logoColor=white"/>
+
+</div>
+
+---
 
 Node 20 · Express · Socket.IO · MongoDB (Mongoose) · Cloudflare R2 · Google Sheets/Drive
 
@@ -123,3 +141,13 @@ Admin actions: `start, end, setMode, loadLot, openBidding, pause, resume, extend
 - Budget guard: a team can never bid so high that it cannot complete its minimum squad, and it cannot exceed a position's maximum (e.g. 2 GKs).
 - Every change is written to MongoDB. After a crash or restart the auction comes back **paused** on the same lot with the same price and remaining time.
 - Every bid, rejection and admin action is stored in an audit log.
+
+---
+
+<div align="center">
+
+<sub>Built by <a href="https://www.linkedin.com/in/deepan-pramanick-3b3b90285/">Deepan Pramanick</a> · B.Tech IT, IEM Kolkata</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c31432,100:1e3c72&height=100&section=footer" width="100%"/>
+
+</div>
